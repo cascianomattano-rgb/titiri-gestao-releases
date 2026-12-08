@@ -1,5 +1,5 @@
 {
-  "versao": "1.0",
-  "novidades": "Versão inicial do Titiri Gestão.",
-  "url_download": "https://github.com/cascianomattano-rgb/titiri-gestao-releases/releases/latest/download/Instalador_TitiriGestao.zip"
+  "versao": "1.1",
+  "novidades": "Desconto em porcentagem (%) no PDV e Pedidos, opção de dividir o pagamento em até 2 formas com cálculo automático do restante, parcelamento de 1x a 12x no cartão de crédito e precisão de 2 casas decimais em todos os valores.",
+  "url_download": "https://github.com/cascianomattano-rgb/titiri-gestao-releases/releases/download/v1.1/Instalador_TitiriGestao_v1_1.zip"
 }
